@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro Empleados - Zentrix</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<canvas id="renderCanvas"></canvas>
+<div class="veil"></div>
+
+<div class="form-container">
+  <form id="empleadoForm" enctype="multipart/form-data">
+    <div class="form-header">
+      <h2>Registro Empleados</h2>
+      <p class="form-subtitle">Bienvenido a Zentrix</p>
+    </div>
+    
+    <div class="form-group">
+      <input name="nombre" placeholder="Nombre completo" required />
+    </div>
+    
+    <div class="form-group">
+      <input name="celular" placeholder="Celular" required />
+    </div>
+    
+    <div class="form-group">
+      <input name="email" type="email" placeholder="Email" required />
+    </div>
+    
+    <div class="form-group">
+      <input name="password" type="password" placeholder="Password" required />
+    </div>
+    
+    <div class="form-group">
+      <input name="photo" type="file" accept="image/*" />
+      <small>Foto de perfil (opcional)</small>
+    </div>
+    
+    <button type="submit" class="btn-submit">Registrar</button>
+  </form>
+</div>
+
+<!-- Babylon.js CDN con GridMaterial -->
+<script src="https://cdn.babylonjs.com/babylon.js"></script>
+<script src="https://cdn.babylonjs.com/materialsLibrary/babylon.gridMaterial.min.js"></script>
+<script src="tree.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
